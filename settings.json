@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "Stevesmpf.aternos.me",
-    "port": :38623,
+    "port": 38623,
     "version": "1.20.1",
     "try-creative": false
   },
